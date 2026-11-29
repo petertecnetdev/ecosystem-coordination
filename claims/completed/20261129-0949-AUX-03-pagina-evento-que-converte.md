@@ -7,7 +7,7 @@ task: Artigo evergreen e kit social sobre página de evento que ajuda o público
 branch: main (somente documentação de coordenação)
 status: completed
 started_at: 2026-11-29T09:49:00-03:00
-completed_at: 2026-11-29T10:08:00-03:00
+completed_at: 2026-11-29T09:49:25-03:00
 files_or_scope:
 - deliverables/AUX-03/20261129-0949-AUX-03-artigo-pagina-evento-que-converte.md
 - worklogs/20261129-0949-AUX-03-pagina-evento-que-converte.md
