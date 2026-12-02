@@ -12,7 +12,7 @@ Aquisição de produtores, copy comercial, landing page, SEO editorial e distrib
 #### Confirmado
 - Na `main` do frontend, `src/pages/ProducerLandingPage.js` ainda comunica trial de 30 dias e assinatura após o período de avaliação (SHA `10d8549cd9ba3abaa3427c0c040239bbcf523e5e`).
 - Na API, `config/subscriptions.php` declara Cutinapp com `subscription_enabled=false`, `monetization_model=transaction_fee` e `plans=[]` (SHA `380033cdb502c34896b907ae2209c91e31f7f14f`).
-- PR #724 corrige a copy visível da landing para remover trial/assinatura obrigatória, preservar o CTA **Cadastrar minha produção** e explicar que taxas por transação e do meio de pagamento podem se aplicar. PR está aberto, não integrado.
+- PR #724 corrige a copy visível da landing para remover trial/assinatura obrigatória, preservar o CTA **Cadastrar minha produção** e explicar que taxas por transação podem se aplicar. PR está aberto, não integrado.
 - PR #727 corrige title/description/Schema.org da landing e declara dependência de #724 ou do mesmo release. PR está aberto e Draft.
 - PR #726 propõe colocar o CTA do primeiro evento acima do checklist de onboarding; ainda aberto e sem validação de runtime nesta execução.
 - A landing já descreve criação/publicação de eventos, ingressos/lotes, itens opcionais, páginas públicas compartilháveis, participantes, check-in por QR Code, agenda recorrente e reutilização de edições.
@@ -43,7 +43,7 @@ Incluir o bloco FAQ na mesma frente editorial de PR #724 ou em patch aprovado pe
 **H2: Perguntas frequentes para produtores de eventos**
 
 **A Cutinapp exige mensalidade para começar?**  
-Não há assinatura obrigatória para começar. Taxas por transação e do meio de pagamento podem ser aplicadas às vendas. Confira as condições apresentadas antes de vender.
+Não há assinatura obrigatória para começar. Taxas por transação podem ser aplicadas às vendas. Confira as condições apresentadas antes de vender.
 
 **Como começo a usar a Cutinapp?**  
 Crie sua conta, cadastre sua produção e prepare as informações do primeiro evento.
@@ -71,7 +71,7 @@ A plataforma oferece recursos de agenda recorrente e reutilização de edições
 4. Organize ingressos, lotes e itens.
 5. Compartilhe o link com seu público.
 6. Acompanhe participantes e check-in.
-7. Comece sem assinatura obrigatória. Taxas por transação e do meio de pagamento podem se aplicar.
+7. Comece sem assinatura obrigatória. Taxas por transação podem se aplicar.
 8. **Cadastre sua produção.**
 
 #### Legenda
@@ -79,7 +79,7 @@ Seu evento não precisa começar com várias ferramentas desconectadas.
 
 Na Cutinapp, você pode organizar sua produção, preparar a página pública, configurar ingressos e acompanhar participantes e check-in.
 
-Não há assinatura obrigatória para começar. Taxas por transação e do meio de pagamento podem se aplicar; confira as condições antes de vender.
+Não há assinatura obrigatória para começar. Taxas por transação podem se aplicar; confira as condições antes de vender.
 
 Quer conhecer o fluxo? **Cadastre sua produção na Cutinapp.**
 
