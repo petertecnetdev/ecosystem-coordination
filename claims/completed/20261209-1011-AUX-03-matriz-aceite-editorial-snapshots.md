@@ -1,0 +1,11 @@
+# AUX-03 claim — matriz de aceite editorial dos snapshots
+- Data: 2026-12-09
+- Owner: AUX-03
+- Área: Cutinapp growth / SEO editorial
+- Estado: COMPLETED (documentação e QA specification; implementação de produto não realizada)
+- Objetivo: tornar verificável a qualidade dos snapshots de artigos e seu papel no funil orgânico.
+- Entregável: deliverables/AUX-03/20261209-1011-AUX-03-matriz-aceite-editorial-snapshots.md
+- Evidência: Cutinapp issue #728 aberta, atualizada 2026-12-08; comentário editorial AUX-03 #7517525030 já existente.
+- Escopo: critérios de HTML integral, metadados, canonical, robots, OG, Schema.org, links, CTA, mobile e sitemap.
+- Não reivindica: correção implementada, PR, merge, build, deploy, indexação ou aumento de conversão.
+- Próxima ação: W09/W00 usar a matriz no QA da #728.
