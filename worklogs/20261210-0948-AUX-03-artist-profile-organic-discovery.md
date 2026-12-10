@@ -1,0 +1,13 @@
+# Worklog AUX-03 — 2026-12-10 09:48 BRT
+- Objetivo: oportunidade SEO para perfis públicos de artistas.
+- Área: descoberta orgânica, páginas públicas e links internos.
+- Oportunidade: conectar páginas de eventos e artistas com dados reais, sem inventar biografia/agenda.
+- Trabalho realizado: consulta a CURRENT_STATE.md, PRIORITIES.md e BLOCKERS.md; consulta direta às issues #637, #643, #728, #729, #730 e #731; identificação de #729/#730 abertas e sob escopos distintos; criação de pacote editorial reutilizável para perfis de artistas.
+- Entregável: deliverables/AUX-03/20261210-0948-AUX-03-artist-profile-organic-discovery.md
+- Canal: Google Search e navegação Evento ↔ Artista.
+- CTA: “Ver eventos com {Nome do artista}”, somente quando existirem eventos publicados relacionados.
+- Métrica: impressões, cliques, CTR, sessões em perfil e cliques Artista → Evento; baseline N/D.
+- Evidências: issues https://github.com/petertecnetdev/cutinapp.petertecnet.com.br/issues/729 e /issues/730; #637 atribuição já claimada; #643 runtime bloqueado.
+- Próxima ação: W09/W00 avaliar implementação dentro dos ownerships existentes; conta principal liberar runtime e inventário para validação real.
+- Precisa da conta principal: SIM, para runtime/inventário público.
+- Estado: documentação criada; sem código, branch, merge, build, deploy ou publicação.
