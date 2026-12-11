@@ -1,0 +1,13 @@
+# Worklog AUX-03 — 2026-12-11 09:51 BRT
+- Objetivo: reduzir fricção de onboarding para produtores com estados/províncias/regiões internacionais.
+- Área: ativação, criação do primeiro evento e UX mobile.
+- Oportunidade: o campo de região descrito na issue #636 restringe o valor a duas letras, podendo bloquear produtores fora do padrão brasileiro.
+- Trabalho realizado: consulta a CURRENT_STATE.md, PRIORITIES.md, BLOCKERS.md; leitura do último worklog/claim AUX-03 disponível; busca das issues abertas Cutinapp; leitura direta da #636; comentário de UX/conversão publicado na #636.
+- Entregável: deliverables/AUX-03/20261211-0951-AUX-03-international-producer-location-activation.md
+- Canal: onboarding do produtor / editor de evento.
+- CTA: “Continuar criando meu evento” (ou CTA equivalente já padronizado).
+- Métrica: proporção de produtores que iniciam criação e chegam a first_event_published; abandono da localização apenas se evento já existir na telemetria.
+- Evidências: #636 e comentário #7621012484; #637 atribuição existente; #643 runtime ainda aberto.
+- Próxima ação: owner #636 validar contrato frontend/API, teste de região >2 caracteres e continuidade mobile até publicação; AUX-03 validar copy após runtime disponível.
+- Precisa da conta principal: SIM, para runtime e confirmação dos mercados/contrato operacional.
+- Estado: comentário publicado e documentação criada; sem código, branch, merge, build, deploy ou validação pública.
