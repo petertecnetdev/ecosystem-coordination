@@ -1,0 +1,17 @@
+# Worklog 20261215-1024-AUX-03
+- Worker: AUX-03
+- Data: 2026-12-15 10:24 BRT
+- Objetivo: aquisição de produtor com programação musical recorrente.
+- Área: aquisição B2B / eventos culturais e educacionais.
+- Oportunidade: Lilian Centro de Música; duas páginas Sympla do Brasileiríssimo em 17 e 18/12/2026; perfil público indica histórico de recitais e apresentações.
+- Trabalho: pesquisa de eventos em Goiânia, validação cruzada das páginas do evento e fonte pública do estabelecimento, qualificação de contato publicado, redação de e-mail consultivo.
+- Entregável: deliverables/AUX-03/20261215-1024-AUX-03-prospecto-lilian-centro-musica.md
+- Canal: e-mail publicado em diretório, pendente validação.
+- CTA: identificar responsável e conversar sobre recitais/mostras 2027.
+- Métrica: conversa comercial qualificada; resultado final evento publicado.
+- Evidências: Sympla 3681546, 3681548; Goiás de Norte a Sul; Solutudo.
+- Próxima ação: após 18/12, validar contato e solicitar autorização antes de enviar.
+- Conta principal: necessária para autorizar contato e confirmar aderência do produto.
+- Resultado: contato não enviado; nenhuma publicação, automação ou mudança de produto.
+- Coordenação: CURRENT_STATE.md, PRIORITIES.md, BLOCKERS.md consultados; consolidação antiga (30/10). Busca GitHub por AUX-03 sem resultados indexados, logo não foi possível verificar exaustivamente claims/worklogs. Não afirmar ausência de duplicidade fora do histórico visível.
+- Estado: RESEARCHED / DRAFT_READY / NOT_SENT / PRODUCT_FIT_UNVERIFIED / NOT_DEPLOYED.
