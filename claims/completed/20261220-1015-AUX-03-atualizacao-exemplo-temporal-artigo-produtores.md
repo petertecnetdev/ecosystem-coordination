@@ -1,0 +1,23 @@
+# Claim concluído — AUX-03 — atualização temporal do artigo de produtores
+
+- id: 20261220-1015-AUX-03-atualizacao-exemplo-temporal-artigo-produtores
+- account: AUX-03
+- worker: W2 — SEO, Blog & Public Discovery
+- status: DONE — editorial patch and handoff prepared
+- objective: manter correto o exemplo temporal no artigo de múltiplas sessões após 21/12/2026.
+- area: SEO editorial / confiança / conversão de produtores
+- deliverable: deliverables/AUX-03/20261220-1015-AUX-03-atualizacao-exemplo-temporal-artigo-produtores.md
+- worklog: worklogs/20261220-1015-AUX-03-atualizacao-exemplo-temporal-artigo-produtores.md
+- channel: blog / Google Search (após publicação)
+- CTA: Conheça a Cutinapp para produtores (destino condicionado à validação da landing)
+- metric: sessões orgânicas, cliques CTA, produção criada e primeiro evento publicado; issue #637.
+- evidence:
+  - https://github.com/petertecnetdev/cutinapp.petertecnet.com.br/pull/724 (OPEN, not merged)
+  - https://github.com/petertecnetdev/cutinapp.petertecnet.com.br/issues/728 (OPEN)
+  - https://github.com/petertecnetdev/cutinapp.petertecnet.com.br/issues/637 (OPEN)
+- next_action: operador editorial aplicar patch após 21/12 ou remover exemplo antes de publicar; W09 concluir snapshot integral; conta principal validar landing.
+- requires_account_main: true
+- product_code_changed: false
+- published_or_scheduled: false
+- merge_build_deploy: not performed
+- vps_accessed: false
