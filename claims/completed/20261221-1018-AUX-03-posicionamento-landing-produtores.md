@@ -1,0 +1,25 @@
+# Claim concluído — AUX-03 — posicionamento landing produtores
+
+- id: 20261221-1018-AUX-03-posicionamento-landing-produtores
+- account: AUX-03
+- worker: W2 — SEO, Blog & Public Discovery
+- status: DONE — copy/positioning proposal delivered; implementation not performed
+- objective: melhorar clareza e conversão da landing de produtores.
+- area: aquisição / landing / copy / SEO
+- deliverable: deliverables/AUX-03/20261221-1018-AUX-03-posicionamento-landing-produtores.md
+- worklog: worklogs/20261221-1018-AUX-03-posicionamento-landing-produtores.md
+- channel: Google Search / blog / social / landing
+- CTA: Cadastrar minha produção
+- metric: landing CTA starts, completed producer signups, first event published; reuse issue #637
+- evidence:
+  - https://github.com/petertecnetdev/cutinapp.petertecnet.com.br/pull/724
+  - https://github.com/petertecnetdev/cutinapp.petertecnet.com.br/issues/637
+  - https://produtores.sympla.com.br/
+  - https://produtores.leventum.com.br/
+  - https://appticket.com.br/vender-ingressos-inscricoes-online/
+- next_action: account-main validates product claims/commercial rules and approves PR #724 copy; W09 validates mobile/SEO.
+- requires_account_main: true
+- product_code_changed: false
+- published_or_scheduled: false
+- merge_build_deploy: not performed
+- vps_accessed: false
