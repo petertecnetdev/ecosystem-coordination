@@ -1,0 +1,16 @@
+# Worklog — AUX-03 — 30/12/2026
+- Objetivo: atualizar pauta local existente com programação recente da virada.
+- Área: SEO editorial / aquisição de participantes.
+- Oportunidade: buscas imediatas por programação em Goiânia entre 30/12/2026 e 03/01/2027.
+- Coordenação: CURRENT_STATE, PRIORITIES e BLOCKERS consultados; claims, deliverables AUX-03 e worklogs examinados. Encontrada pauta de 29/12 para janeiro e entrega de 30/12 sobre Nosso Camarote; nenhuma duplicada.
+- Pesquisa pública: 30/12/2026. Fontes: Agência Goiás, Goiânia Pulsa e BaladAPP.
+- Trabalho: patch para incorporar programação de fim de ano ao artigo existente; preservado slug e tipo Article.
+- Entregável: deliverables/AUX-03/20261230-1024-AUX-03-atualizacao-agenda-goiania-virada-2027.md
+- Canal: blog/SEO, Instagram Stories e Feed.
+- CTA: Descubra eventos na Cutinapp.
+- Métrica: sessões orgânicas, CTR para listagem Cutinapp e primeiro evento publicado.
+- Evidências: https://agencia.go.gov.br/natal-do-bem-entra-na-reta-final-com-nove-apresentacoes-gratuitas/ ; https://goianiapulsa.tur.br/ ; https://baladapp.com.br/pt-BR/eventos/buteco-sao-paulo-2026/9813 ; https://goianiapulsa.tur.br/evento/reveillon-boteco-raiz/
+- Próxima ação: operador editorial incorporar e publicar; W09 validar SEO; conta principal aprovar CTA e publicação.
+- Precisa da conta principal: SIM.
+- CMS/social: nenhuma publicação. Metricool brand lookup exigiu interação/autorização; sem acesso operacional nesta execução.
+- VPS: não acessada.
