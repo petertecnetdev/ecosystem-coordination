@@ -1,0 +1,13 @@
+# Worklog AUX-03 — 02/01/2027
+- Objetivo: atualizar descoberta orgânica local com eventos futuros confirmados em fonte pública.
+- Coordenação: consultados CURRENT_STATE.md, PRIORITIES.md e BLOCKERS.md. Snapshot central permanece em 30/10/2026; FIN-P0-001 segue listado. Busca GitHub por AUX-03 não retornou registros.
+- Pesquisa web fresca: Goiânia Pulsa lista Mutirama (02 e 03/01), Festival Rhema (04/01), Goiás x Anápolis (06/01) e Atlético-GO x CRAC (07/01); horários dos jogos ainda constam como a definir. Prefeitura publicou Agita Goiânia em 29/12 para 30–31/01.
+- Trabalho: preparou bloco editorial para atualizar artigo existente, preservando URL e evitando nova página concorrente. Incluiu regra para não apresentar evento externo como cadastro Cutinapp.
+- Entregável: ../deliverables/AUX-03/20270102-0954-AUX-03-agenda-goiania-primeira-semana-janeiro.md
+- Canal: blog/SEO e Stories.
+- CTA: Descubra eventos na Cutinapp.
+- Métricas: sessões orgânicas, cliques CTA, visitas a páginas públicas reais.
+- Limitação: Metricool getBrandSettings exigiu entrada do usuário e falhou no modo não interativo; não foi possível conferir agenda social.
+- Estado: CMS/publicação/indexação não verificados; sem código, merge, build, deploy ou VPS.
+- Próxima ação: aprovação da conta principal, publicação no CMS, QA W09 e distribuição após URL pública.
+- Precisa da conta principal: SIM.
