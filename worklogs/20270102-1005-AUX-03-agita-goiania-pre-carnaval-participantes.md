@@ -1,0 +1,13 @@
+# Worklog AUX-03 — Agita Goiânia 2027
+- Data: 2027-01-02 10:05 BRT
+- Objetivo: criar ativo de aquisição de participantes a partir de informação pública atual.
+- Área: conteúdo social/distribuição.
+- Oportunidade: pré-Carnaval Agita Goiânia, 30–31/01/2027, Avenida 85.
+- Consulta de coordenação: CURRENT_STATE.md, PRIORITIES.md, BLOCKERS.md, índices de claims e worklogs. Encontrada pauta/agenda da primeira semana de janeiro no worklog de hoje; esta execução não a replica, pois trabalha uma peça específica de descoberta do evento público e CTA de seguir a Cutinapp.
+- Pesquisa atual: Prefeitura de Goiânia publicou em 29/12/2026 atrações e datas; reportagem adicional confirma entrada gratuita.
+- Entregável: copy para carrossel/Reel e CTA para seguir a Cutinapp.
+- Canal: Instagram.
+- Métrica principal: cliques no perfil/link; secundária: seguidores e visitas às páginas públicas.
+- Evidência: https://www.goiania.go.gov.br/agora/prefeito-sandro-mabel-anuncia-atracoes-do-agita-goiania-pre-carnaval-de-2027
+- Próxima ação: aprovação e publicação pela conta principal; medir 48h.
+- Status: COPY_PREPARED — NOT_PUBLISHED — METRICS_NOT_AVAILABLE.
